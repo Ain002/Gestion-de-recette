@@ -1,0 +1,108 @@
+# 🧑‍🍳 Projet Java – Gestion de Recettes
+
+## 🎯 Objectif
+Créer une application Java permettant de gérer, filtrer et rechercher des recettes, avec une persistance des données (fichier ou base SQL) et une interface (console, JavaFX ou JSP).
+
+---
+
+## 🧩 Phase 1 – Structure du projet (POO)
+**Objectif : créer l’ossature propre et logique de ton application.**
+
+- [ok] Créer le package `model`
+- [ok] Créer la classe `Ingredient` (nom, quantité, unité)
+- [ok] Créer la classe `Recette` (titre, catégorie, durée, difficulté, liste d’ingrédients, étapes)
+- [ok] Créer la classe `Categorie` (nom de la catégorie)
+- [ok] Créer la classe `LivreDeRecettes` contenant une `ArrayList<Recette>`
+- [ ] Implémenter les méthodes :
+  - [ ] `ajouterRecette()`
+  - [ ] `supprimerRecette()`
+  - [ ] `chercherRecetteParNom()`
+  - [ ] `filtrerParCategorie()`
+  - [ ] `afficherToutesLesRecettes()`
+- [ ] Créer une classe `Main` pour tester en console
+- [ ] Créer un menu console interactif (boucle while + Scanner)
+
+---
+
+## 💾 Phase 2 – Persistance des données
+**Objectif : permettre la sauvegarde et le chargement des recettes.**
+
+### Option A : fichiers
+- [ ] Créer la classe `DataManager`
+- [ ] Sauvegarder les recettes dans un fichier texte ou CSV
+- [ ] Charger les recettes au démarrage
+- [ ] Gérer les erreurs (fichier manquant, format invalide)
+
+### Option B : base de données (SQLite via JDBC)
+- [ ] Créer la base et les tables :
+  - [ ] `recette`
+  - [ ] `ingredient`
+  - [ ] `categorie`
+- [ ] Implémenter les opérations CRUD
+- [ ] Connecter `LivreDeRecettes` à la base via `DataManager`
+
+---
+
+## 🖥️ Phase 3 – Interface utilisateur
+**Objectif : rendre ton application agréable à utiliser.**
+
+### Option A : JavaFX (desktop)
+- [ ] Créer la fenêtre principale (menu latéral + liste des recettes)
+- [ ] Afficher les recettes sous forme de cartes
+- [ ] Ajouter une fenêtre d’ajout/modification
+- [ ] Gérer la suppression et la sauvegarde directe
+
+### Option B : JSP/Servlets (web)
+- [ ] Configurer le projet web sous Tomcat
+- [ ] Créer les pages JSP :
+  - [ ] `index.jsp`
+  - [ ] `recette.jsp`
+  - [ ] `ajout.jsp`
+- [ ] Créer les servlets associées (`RecetteServlet`, etc.)
+- [ ] Connecter la base de données via JDBC
+- [ ] Gérer l’ajout, la suppression et la modification côté web
+
+---
+
+## 🧠 Phase 4 – Fonctionnalités avancées
+**Objectif : rendre ton app plus intelligente.**
+
+- [ ] Recherche multi-critères (nom, ingrédient, catégorie, durée)
+- [ ] Score de correspondance des ingrédients (≥ 80 %)
+- [ ] Tri (par nom, difficulté, durée)
+- [ ] Fonction “recette aléatoire du jour”
+- [ ] Export des recettes (texte ou CSV)
+
+---
+
+## 🔒 Phase 5 – Bonus et finition
+**Objectif : professionnaliser le projet.**
+
+- [ ] Gestion d’utilisateurs (login + recettes personnelles)
+- [ ] Logo et charte graphique (si JavaFX/JSP)
+- [ ] Documentation (`README.md` + diagramme UML)
+- [ ] Fichier `.properties` pour messages/config
+- [ ] Nettoyage du code + commentaires
+- [ ] Compilation finale (.jar ou .war)
+
+---
+
+## 🧭 Optionnel – Pour aller plus loin
+- [ ] Créer une API REST (`/api/recettes`)
+- [ ] Connecter un front en React/Vue
+- [ ] Héberger la version web sur Tomcat ou Docker
+
+---
+
+## 📅 Suivi de progression
+| Phase | Tâches terminées | Total tâches | Progression |
+|-------|------------------|--------------|--------------|
+| Phase 1 | 0 | 8 | 0% |
+| Phase 2 | 0 | 8 | 0% |
+| Phase 3 | 0 | 8 | 0% |
+| Phase 4 | 0 | 5 | 0% |
+| Phase 5 | 0 | 6 | 0% |
+
+---
+
+💡 *Conseil : commence en console, rends ton code propre et réutilisable. L’interface viendra naturellement après.*
