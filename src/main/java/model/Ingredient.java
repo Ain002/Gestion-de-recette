@@ -1,15 +1,21 @@
 package model;
 
-Public class Ingredient(){
-    string nom;
+public class Ingredient {
+    String nom;
     double quantite;
-    string unite;
+    String unite;
 
-    public string getUnite() {
+    public Ingredient(String nom, double quantite, String unite) {
+        this.nom = nom;
+        this.quantite = quantite;
+        this.unite = unite;
+    }
+
+    public String getUnite() {
         return unite;
     }
 
-    public void setUnite(string unite) {
+    public void setUnite(String unite) {
         this.unite = unite;
     }
 
@@ -21,11 +27,11 @@ Public class Ingredient(){
         this.quantite = quantite;
     }
 
-    public string getNom() {
+    public String getNom() {
         return nom;
     }
 
-    public void setNom(string nom) {
+    public void setNom(String nom) {
         this.nom = nom;
     }
 }

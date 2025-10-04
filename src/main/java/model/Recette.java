@@ -1,18 +1,20 @@
 package model;
 
+import java.util.Vector;
+
 public class Recette {
-    string titre;
+    String titre;
     Categorie categorie;
     double duree;
     int difficulte;
     Vector<Ingredient> list_ingredient;
     Vector<String> etapes;
 
-    public string getTitre() {
+    public String getTitre() {
         return titre;
     }
 
-    public void setTitre(string titre) {
+    public void setTitre(String titre) {
         this.titre = titre;
     }
 
@@ -56,7 +58,7 @@ public class Recette {
         this.etapes = etapes;
     }
 
-    public Recette(string titre, Categorie categorie, double duree, int difficulte, Vector<Ingredient> list_ingredient, Vector<String> etapes) {
+    public Recette(String titre, Categorie categorie, double duree, int difficulte, Vector<Ingredient> list_ingredient, Vector<String> etapes) {
         this.setTitre(titre);
         this.setCategorie(categorie);
         this.setDuree(duree);

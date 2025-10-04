@@ -13,14 +13,14 @@ Créer une application Java permettant de gérer, filtrer et rechercher des rece
 - [ok] Créer la classe `Recette` (titre, catégorie, durée, difficulté, liste d’ingrédients, étapes)
 - [ok] Créer la classe `Categorie` (nom de la catégorie)
 - [ok] Créer la classe `LivreDeRecettes` contenant une `ArrayList<Recette>`
-- [ ] Implémenter les méthodes :
-  - [ ] `ajouterRecette()`
-  - [ ] `supprimerRecette()`
-  - [ ] `chercherRecetteParNom()`
-  - [ ] `filtrerParCategorie()`
-  - [ ] `afficherToutesLesRecettes()`
-- [ ] Créer une classe `Main` pour tester en console
-- [ ] Créer un menu console interactif (boucle while + Scanner)
+- [ok] Implémenter les méthodes :
+  - [ok] `ajouterRecette()`
+  - [ok] `supprimerRecette()`
+  - [ok] `chercherRecetteParNom()`
+  - [ok] `filtrerParCategorie()`
+  - [ok] `afficherToutesLesRecettes()`
+- [ok] Créer une classe `Main` pour tester en console
+- [ok] Créer un menu console interactif (boucle while + Scanner)
 
 ---
 
